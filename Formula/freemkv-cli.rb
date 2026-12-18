@@ -20,23 +20,23 @@ class FreemkvCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-cli-aarch64-macos"
-      sha256 "4c0fb6f5fcce260ccde4c8d07261ef301434687c7e8cecc72809a86d18652b0a"
+      url "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-cli-aarch64-macos"
+      sha256 "412151b1946ecab265d742a3d621f17ec13e7cfd18fd83986aaa2e5e7026d31f"
     end
     on_intel do
-      url "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-cli-x86_64-macos"
-      sha256 "2486fd16358b6cb4ec9f08e702279f651e456dd94d3fab9498c5a30e4a790b4a"
+      url "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-cli-x86_64-macos"
+      sha256 "94ab57b7e500551783003935b24edc845234c83b78bad06bf36342f06054a146"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-cli-aarch64-linux"
-      sha256 "c345ccc9f95c5a8b86e5f4c4b21e07fa024ecb1be9b1222a7c26550d3f196721"
+      url "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-cli-aarch64-linux"
+      sha256 "f52c2a9115d53e0b0a88db770116575e566e7c10ca7d8d09b80d3deead0986b2"
     end
     on_intel do
-      url "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-cli-x86_64-linux"
-      sha256 "71f37e9c73380c0d46238fbe48bef551f69bcbf5e607023dcdb67399eff989e5"
+      url "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-cli-x86_64-linux"
+      sha256 "4300607fcdb34473ea897696271563e3ccffb86d643a75fc8e101e63bc78b552"
     end
   end
 
