@@ -40,9 +40,9 @@
 cask "freemkv" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.8.13"
-  sha256 arm:   "f9f7fee9ded02d4ed1d2288687642d807ba9c6bd633310835b72b7820dff7f82",
-         intel: "43e5e1c3b9b6598e59bf300b7b971bb2b580c6f2fc8671a6276a94fd30966240"
+  version "1.8.14"
+  sha256 arm:   "d66f202b4687d3b9fffa8d959a855825451537fc9007acca5567f7495927231c",
+         intel: "a4b9e1ab5e59aa18bdcea51e24be57bd6af43517fbc016141e0a165fad9420cb"
 
   url "https://github.com/freemkv/freemkv/releases/download/v#{version}/freemkv-#{arch}-macos.zip"
   name "freemkv"
